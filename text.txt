@@ -1,0 +1,275 @@
+<!DOCTYPE html>
+<html lang="hi">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Indra Enterprises | HDD Drilling Tools & Spare Parts</title>
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+
+  <!-- Navbar -->
+  <header class="navbar">
+    <div class="nav-inner">
+      <div class="logo-area">
+        <img src="logo.jpeg" alt="Indra Enterprises Logo" class="logo-img" />
+        <div class="logo-text-block">
+          <span class="logo-title">Indra Enterprises</span>
+          <span class="logo-subtitle">HDD Drilling Tools & Spares</span>
+        </div>
+      </div>
+      <nav class="nav-links">
+        <a href="#home">Home</a>
+        <a href="#about">About</a>
+        <a href="#products">Products</a>
+        <a href="#gallery">Gallery</a>
+        <a href="#contact">Contact</a>
+      </nav>
+    </div>
+  </header>
+
+  <!-- Hero Section -->
+  <section id="home" class="hero">
+    <div class="hero-overlay"></div>
+    <div class="hero-content">
+      <p class="hero-tag">17+ Years in HDD Industry</p>
+      <h1>Indra Enterprises</h1>
+      <h2>Horizontal Directional Drilling (HDD) Tools & Spare Parts</h2>
+      <p class="hero-text">
+        हम 17+ साल के अनुभव के साथ HDD Drilling Tools & Spare Parts का
+        निर्माण, बिक्री और सप्लाई करते हैं – उच्च गुणवत्ता, बेहतर परफ़ॉर्मेंस
+        और लंबी लाइफ के साथ।
+      </p>
+      <div class="hero-actions">
+        <a href="#products" class="btn-primary">View Products</a>
+        <a href="#contact" class="btn-outline">Contact Now</a>
+      </div>
+    </div>
+  </section>
+
+  <!-- About Section -->
+  <section id="about" class="section">
+    <div class="section-header">
+      <h2>About Us</h2>
+      <p>Hindi + English Profile</p>
+    </div>
+    <div class="section-body two-col">
+      <div>
+        <p>
+          <strong>Indra Enterprises</strong> Horizontal Directional Drilling
+          (HDD) industry में <strong>17+ years ka strong experience</strong>
+          रखता है। हम India के leading manufacturers &amp; suppliers में से एक हैं,
+          जो HDD Drilling Tools और Spare Parts को high-quality standards के साथ
+          manufacture करते हैं।
+        </p>
+        <p>
+          हमारी टीम experienced welders, fabricators और machinists से बनी है,
+          जो हर product को precision, strength और durability के साथ तैयार करती है।
+          हमारा focus है – <strong>strong, reliable &amp; long-life HDD tools</strong>
+          provide करना।
+        </p>
+      </div>
+      <div>
+        <h3>Our Expertise / हमारी विशेषज्ञता</h3>
+        <ul class="check-list">
+          <li>HDD Reamers – Barrel, Fluted (Hole Opener)</li>
+          <li>Drilling Bits – Carbide Inserted, Long Life</li>
+          <li>Swivels – Heavy Duty Pulling Swivels</li>
+          <li>Duct Rodder (FRP Rods) – 9 mm to 15 mm</li>
+          <li>Track Roller, Track Link, Rubber Track &amp; Rubber Pad</li>
+          <li>Drill Rods, Adaptors &amp; Couplers</li>
+          <li>Polymer, Copper Powder &amp; Other HDD Consumables</li>
+        </ul>
+
+        <h3>Why Choose Us?</h3>
+        <ul class="check-list">
+          <li>17+ Years Practical Field Experience</li>
+          <li>High-grade Steel &amp; Carbide Material</li>
+          <li>Heavy Duty Welding &amp; Finishing</li>
+          <li>Custom Size Manufacturing</li>
+          <li>Pan-India Supply &amp; Fast Delivery</li>
+        </ul>
+      </div>
+    </div>
+  </section>
+
+  <!-- Products Section -->
+  <section id="products" class="section section-alt">
+    <div class="section-header">
+      <h2>Our Products</h2>
+      <p>HDD Drilling Tools &amp; Spare Parts</p>
+    </div>
+
+    <div class="cards-grid">
+      <div class="card">
+        <h3>HDD Reamers</h3>
+        <p>
+          Barrel Reamer, Fluted Reamer (Hole Opener) – heavy-duty welding, hard
+          soil compatible, custom sizes as per requirement.
+        </p>
+      </div>
+
+      <div class="card">
+        <h3>Drilling Bits</h3>
+        <p>
+          Carbide inserted drilling bits with high wear resistance and long
+          performance life for HDD rigs.
+        </p>
+      </div>
+
+      <div class="card">
+        <h3>Swivels</h3>
+        <p>
+          High load pulling swivels made from strong alloy steel, smooth
+          rotation and reliable performance.
+        </p>
+      </div>
+
+      <div class="card">
+        <h3>Duct Rodder (FRP)</h3>
+        <p>
+          FRP Duct Rodder with strong metal frame, size range
+          <strong>9 mm to 15 mm</strong>, suitable for cable &amp; HDD works.
+        </p>
+      </div>
+
+      <div class="card">
+        <h3>Track Roller &amp; Track Link</h3>
+        <p>
+          CNC machined track rollers, heavy-duty bearings and strong track
+          links for HDD and crawler machines.
+        </p>
+      </div>
+
+      <div class="card">
+        <h3>Rubber Track &amp; Rubber Pad</h3>
+        <p>
+          High-strength rubber tracks and pads for different HDD and
+          construction machines.
+        </p>
+      </div>
+
+      <div class="card">
+        <h3>Drill Rods &amp; Couplers</h3>
+        <p>
+          Precision threaded drill rods, short pieces, couplers – custom length
+          and sizes available on order.
+        </p>
+      </div>
+
+      <div class="card">
+        <h3>Consumables</h3>
+        <p>
+          Copper powder, polymer and other HDD consumables for smooth drilling
+          operations.
+        </p>
+      </div>
+    </div>
+  </section>
+
+  <!-- Gallery Section -->
+  <section id="gallery" class="section">
+    <div class="section-header">
+      <h2>Gallery</h2>
+      <p>Some of our HDD Tools &amp; Spare Parts</p>
+    </div>
+
+    <div class="gallery-grid">
+      <!-- Yahan apni original images ke path daal sakte ho -->
+      <!-- Example: <img src="images/drill-bit-1.jpg" alt="Drilling Bit" /> -->
+
+      <!-- Placeholder items (aap inke src change kar lena apni images se) -->
+      <div class="gallery-item">
+        <div class="gallery-placeholder">Reamers</div>
+      </div>
+      <div class="gallery-item">
+        <div class="gallery-placeholder">Drilling Bits</div>
+      </div>
+      <div class="gallery-item">
+        <div class="gallery-placeholder">Swivels</div>
+      </div>
+      <div class="gallery-item">
+        <div class="gallery-placeholder">Duct Rodder</div>
+      </div>
+      <div class="gallery-item">
+        <div class="gallery-placeholder">Track Roller</div>
+      </div>
+      <div class="gallery-item">
+        <div class="gallery-placeholder">Rubber Track</div>
+      </div>
+    </div>
+
+    <p class="gallery-note">
+      Note: Aap apni asli product photos (jo humne catalogue me use ki hain)
+      yahan add kar sakte hain – bas <code>&lt;img&gt;</code> tag me apni image
+      ka नाम / path laga दीजिए।
+    </p>
+  </section>
+
+  <!-- Contact Section -->
+  <section id="contact" class="section section-alt">
+    <div class="section-header">
+      <h2>Contact Us</h2>
+      <p>Orders, Enquiries &amp; Custom Manufacturing</p>
+    </div>
+
+    <div class="section-body two-col">
+      <div>
+        <h3>Indra Enterprises</h3>
+        <p>
+          <strong>Address:</strong><br />
+          E-486, J J Colony, Shiv Vihar, Hastsal<br />
+          Uttam Nagar, New Delhi – 110059
+        </p>
+        <p>
+          <strong>Mobile:</strong>
+          <a href="tel:7503667656">+91 75036 67656</a><br />
+          <strong>WhatsApp:</strong>
+          <a href="https://wa.me/917503667656" target="_blank">+91 75036 67656</a>
+        </p>
+        <p>
+          <strong>Working Hours:</strong><br />
+          Monday – Saturday, 9:00 AM to 7:00 PM
+        </p>
+        <p>
+          For bulk orders, dealership or custom HDD tools – feel free to call
+          or message on WhatsApp.
+        </p>
+      </div>
+
+      <div>
+        <h3>Send us a message</h3>
+        <form class="contact-form" onsubmit="return false;">
+          <div class="form-group">
+            <label>नाम / Name</label>
+            <input type="text" placeholder="अपना नाम लिखें / Your Name" />
+          </div>
+          <div class="form-group">
+            <label>मोबाइल / Mobile</label>
+            <input type="text" placeholder="आपका मोबाइल नंबर / Phone Number" />
+          </div>
+          <div class="form-group">
+            <label>संदेश / Message</label>
+            <textarea placeholder="अपनी requirement या enquiry लिखें..."></textarea>
+          </div>
+          <button class="btn-primary">Submit (Demo)</button>
+          <p class="form-note">
+            Note: Ye demo form hai. Real enquiries ke liye call ya WhatsApp karein.
+          </p>
+        </form>
+      </div>
+    </div>
+  </section>
+
+  <!-- Footer -->
+  <footer class="footer">
+    <p>© 2025 Indra Enterprises – All Rights Reserved.</p>
+  </footer>
+
+  <!-- Floating WhatsApp Button -->
+  <a href="https://wa.me/917503667656" class="whatsapp-button" target="_blank">
+    WhatsApp
+  </a>
+
+</body>
+</html>
